@@ -1,0 +1,239 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://www.seakingsstudios.com/arcada",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.seakingsstudios.com/arcada",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "https://www.seakingsstudios.com/arcada",
+      "permanent": true
+    },
+    {
+      "source": "/2048.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/2048",
+      "permanent": true
+    },
+    {
+      "source": "/2048",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/2048",
+      "permanent": true
+    },
+    {
+      "source": "/ahorcado.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ahorcado",
+      "permanent": true
+    },
+    {
+      "source": "/ahorcado",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ahorcado",
+      "permanent": true
+    },
+    {
+      "source": "/ajolote-volador.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ajolote-volador",
+      "permanent": true
+    },
+    {
+      "source": "/ajolote-volador",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ajolote-volador",
+      "permanent": true
+    },
+    {
+      "source": "/batalla-naval.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/batalla-naval",
+      "permanent": true
+    },
+    {
+      "source": "/batalla-naval",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/batalla-naval",
+      "permanent": true
+    },
+    {
+      "source": "/buscaminas.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/buscaminas",
+      "permanent": true
+    },
+    {
+      "source": "/buscaminas",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/buscaminas",
+      "permanent": true
+    },
+    {
+      "source": "/conecta4.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/conecta4",
+      "permanent": true
+    },
+    {
+      "source": "/conecta4",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/conecta4",
+      "permanent": true
+    },
+    {
+      "source": "/domino.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/domino",
+      "permanent": true
+    },
+    {
+      "source": "/domino",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/domino",
+      "permanent": true
+    },
+    {
+      "source": "/gato.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/gato",
+      "permanent": true
+    },
+    {
+      "source": "/gato",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/gato",
+      "permanent": true
+    },
+    {
+      "source": "/juego-ajolote.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/juego-ajolote",
+      "permanent": true
+    },
+    {
+      "source": "/juego-ajolote",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/juego-ajolote",
+      "permanent": true
+    },
+    {
+      "source": "/loteria.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/loteria",
+      "permanent": true
+    },
+    {
+      "source": "/loteria",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/loteria",
+      "permanent": true
+    },
+    {
+      "source": "/memoria.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/memoria",
+      "permanent": true
+    },
+    {
+      "source": "/memoria",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/memoria",
+      "permanent": true
+    },
+    {
+      "source": "/numpuz.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/numpuz",
+      "permanent": true
+    },
+    {
+      "source": "/numpuz",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/numpuz",
+      "permanent": true
+    },
+    {
+      "source": "/serpientes.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/serpientes",
+      "permanent": true
+    },
+    {
+      "source": "/serpientes",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/serpientes",
+      "permanent": true
+    },
+    {
+      "source": "/smash-brick.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/smash-brick",
+      "permanent": true
+    },
+    {
+      "source": "/smash-brick",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/smash-brick",
+      "permanent": true
+    },
+    {
+      "source": "/snake.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/snake",
+      "permanent": true
+    },
+    {
+      "source": "/snake",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/snake",
+      "permanent": true
+    },
+    {
+      "source": "/solitario.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/solitario",
+      "permanent": true
+    },
+    {
+      "source": "/solitario",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/solitario",
+      "permanent": true
+    },
+    {
+      "source": "/sopa-letras.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/sopa-letras",
+      "permanent": true
+    },
+    {
+      "source": "/sopa-letras",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/sopa-letras",
+      "permanent": true
+    },
+    {
+      "source": "/spider.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/spider",
+      "permanent": true
+    },
+    {
+      "source": "/spider",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/spider",
+      "permanent": true
+    },
+    {
+      "source": "/sudoku.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/sudoku",
+      "permanent": true
+    },
+    {
+      "source": "/sudoku",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/sudoku",
+      "permanent": true
+    },
+    {
+      "source": "/tower.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/tower",
+      "permanent": true
+    },
+    {
+      "source": "/tower",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/tower",
+      "permanent": true
+    },
+    {
+      "source": "/tuercas-locas.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/tuercas-locas",
+      "permanent": true
+    },
+    {
+      "source": "/tuercas-locas",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/tuercas-locas",
+      "permanent": true
+    },
+    {
+      "source": "/verdugo.html",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ahorcado",
+      "permanent": true
+    },
+    {
+      "source": "/verdugo",
+      "destination": "https://www.seakingsstudios.com/arcada/jugar/ahorcado",
+      "permanent": true
+    }
+  ]
+}
