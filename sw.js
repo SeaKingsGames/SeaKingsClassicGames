@@ -3,7 +3,7 @@
    Cachea toda la app para uso offline
    ===================================================== */
 
-const VERSION = 'sk-v14';
+const VERSION = 'sk-v15';
 const STATIC_CACHE  = `seakings-static-${VERSION}`;
 const RUNTIME_CACHE = `seakings-runtime-${VERSION}`;
 
@@ -46,7 +46,7 @@ const APP_SHELL = [
   './img/ajolote/tianguis.jpg',
   './img/ajolote/meta.jpg',
   './palabras.js',
-  './comun.js',
+  './comun.js?v=15',
   './idiomas.js',
   './idiomas-dic.js',
   './palabras-otros.js',
